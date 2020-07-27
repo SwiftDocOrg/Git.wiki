@@ -8,7 +8,7 @@ public final class Branch: Reference
 
 ## Inheritance
 
-[`Reference`](/Reference)
+[`Reference`](./Reference)
 
 ## Properties
 

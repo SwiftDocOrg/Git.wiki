@@ -8,7 +8,7 @@ public final class Blob: Object
 
 ## Inheritance
 
-[`Object`](/Object)
+[`Object`](./Object)
 
 ## Properties
 

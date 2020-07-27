@@ -1,46 +1,46 @@
 # Types
 
-  - [Error](/Error):
+  - [Error](./Error):
     A libgit error.
-  - [Index](/Index):
+  - [Index](./Index):
     A repository index.
-  - [Index.Entry](/Index_Entry):
+  - [Index.Entry](./Index_Entry):
     An entry in the index.
-  - [Object](/Object):
+  - [Object](./Object):
     A blob, commit, tree, or tag annotation.
-  - [Object.ID](/Object_ID):
+  - [Object.ID](./Object_ID):
     An object ID.
-  - [Blob](/Blob):
+  - [Blob](./Blob):
     A file revision object.
-  - [Commit](/Commit):
+  - [Commit](./Commit):
     A commit object.
-  - [Tree](/Tree):
+  - [Tree](./Tree):
     A tree (directory listing) object.
-  - [Tree.Entry](/Tree_Entry):
+  - [Tree.Entry](./Tree_Entry):
     A tree entry.
-  - [Reference](/Reference):
+  - [Reference](./Reference):
     A branch, note, or tag.
-  - [Reference.Format](/Reference_Format):
+  - [Reference.Format](./Reference_Format):
     Normalization options for reference lookup.
-  - [Branch](/Branch):
+  - [Branch](./Branch):
     A named reference to a commit.
-  - [Note](/Note):
+  - [Note](./Note):
     A note attached to a commit.
-  - [Tag](/Tag):
+  - [Tag](./Tag):
     A named reference to an object or another reference.
-  - [Tag.Annotation](/Tag_Annotation):
+  - [Tag.Annotation](./Tag_Annotation):
     A tag annotation.
-  - [Repository](/Repository)
-  - [Repository.Head](/Repository_Head):
+  - [Repository](./Repository)
+  - [Repository.Head](./Repository_Head):
     The repository `HEAD` reference.
-  - [RevisionSortingOptions](/RevisionSortingOptions):
+  - [RevisionSortingOptions](./RevisionSortingOptions):
     Options for the order of the sequence returned by
     `Repository.revisions(with:)`.
-  - [Signature](/Signature):
+  - [Signature](./Signature):
     An action signature (e.g. for committers, taggers, etc).
 
 # Protocols
 
-  - [RevisionWalker](/RevisionWalker):
+  - [RevisionWalker](./RevisionWalker):
     An interface for configuring which revisions are returned by
     `Repository.revisions(with:)`.

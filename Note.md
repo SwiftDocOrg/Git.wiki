@@ -8,7 +8,7 @@ public final class Note: Reference
 
 ## Inheritance
 
-[`Reference`](/Reference)
+[`Reference`](./Reference)
 
 ## Properties
 

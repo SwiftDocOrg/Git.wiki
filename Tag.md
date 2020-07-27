@@ -8,7 +8,7 @@ public final class Tag: Reference
 
 ## Inheritance
 
-[`Reference`](/Reference)
+[`Reference`](./Reference)
 
 ## Properties
 

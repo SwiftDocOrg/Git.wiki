@@ -8,7 +8,7 @@ public final class Tree: Object
 
 ## Inheritance
 
-[`Object`](/Object)
+[`Object`](./Object)
 
 ## Properties
 

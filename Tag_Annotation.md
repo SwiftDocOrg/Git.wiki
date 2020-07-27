@@ -8,7 +8,7 @@ public final class Annotation: Object
 
 ## Inheritance
 
-[`Object`](/Object)
+[`Object`](./Object)
 
 ## Properties
 
