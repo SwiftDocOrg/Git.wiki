@@ -1,1 +1,46 @@
-Welcome to the Git wiki!
+# Types
+
+  - [Error](/Error):
+    A libgit error.
+  - [Index](/Index):
+    A repository index.
+  - [Index.Entry](/Index_Entry):
+    An entry in the index.
+  - [Object](/Object):
+    A blob, commit, tree, or tag annotation.
+  - [Object.ID](/Object_ID):
+    An object ID.
+  - [Blob](/Blob):
+    A file revision object.
+  - [Commit](/Commit):
+    A commit object.
+  - [Tree](/Tree):
+    A tree (directory listing) object.
+  - [Tree.Entry](/Tree_Entry):
+    A tree entry.
+  - [Reference](/Reference):
+    A branch, note, or tag.
+  - [Reference.Format](/Reference_Format):
+    Normalization options for reference lookup.
+  - [Branch](/Branch):
+    A named reference to a commit.
+  - [Note](/Note):
+    A note attached to a commit.
+  - [Tag](/Tag):
+    A named reference to an object or another reference.
+  - [Tag.Annotation](/Tag_Annotation):
+    A tag annotation.
+  - [Repository](/Repository)
+  - [Repository.Head](/Repository_Head):
+    The repository `HEAD` reference.
+  - [RevisionSortingOptions](/RevisionSortingOptions):
+    Options for the order of the sequence returned by
+    `Repository.revisions(with:)`.
+  - [Signature](/Signature):
+    An action signature (e.g. for committers, taggers, etc).
+
+# Protocols
+
+  - [RevisionWalker](/RevisionWalker):
+    An interface for configuring which revisions are returned by
+    `Repository.revisions(with:)`.
