@@ -23,3 +23,29 @@ case attached(:​ Branch)
 ``` swift
 case detached(:​ Commit)
 ```
+
+## Properties
+
+### `attached`
+
+``` swift
+var attached:​ Bool
+```
+
+### `detached`
+
+``` swift
+var detached:​ Bool
+```
+
+### `branch`
+
+``` swift
+var branch:​ Branch?
+```
+
+### `commit`
+
+``` swift
+var commit:​ Commit?
+```
