@@ -12,47 +12,29 @@ public class Signature
 
 ## Initializers
 
-### `init(rawValue:)`
-
-``` swift
-init(rawValue: git_signature)
-```
-
-### `init(name:email:time:timeZone:)`
+### `init(name:​email:​time:​timeZone:​)`
 
 Creates a signature with the specified name, email, time, and time zone.
 
 ``` swift
-public convenience init(name: String, email: String, time: Date = Date(), timeZone: TimeZone = TimeZone.current) throws
+public convenience init(name:​ String, email:​ String, time:​ Date = Date(), timeZone:​ TimeZone = TimeZone.current) throws
 ```
 
 #### Parameters
 
-  - name: - name: The name of the signer.
-  - email: - email: The email of the signer.
-  - time: - time: The time at which the action occurred.
-  - timeZone: - timeZone: The time's corresponding time zone.
+  - name:​ - name:​ The name of the signer.
+  - email:​ - email:​ The email of the signer.
+  - time:​ - time:​ The time at which the action occurred.
+  - timeZone:​ - timeZone:​ The time's corresponding time zone.
 
 ## Properties
-
-### `rawValue`
-
-``` swift
-var rawValue: git_signature
-```
-
-### `managed`
-
-``` swift
-var managed: Bool
-```
 
 ### `name`
 
 The name of the signer.
 
 ``` swift
-var name: String
+var name:​ String
 ```
 
 ### `email`
@@ -60,7 +42,7 @@ var name: String
 The email of the signer.
 
 ``` swift
-var email: String
+var email:​ String
 ```
 
 ### `time`
@@ -68,7 +50,7 @@ var email: String
 The time at which the action occurred.
 
 ``` swift
-var time: Date
+var time:​ Date
 ```
 
 ### `timeZone`
@@ -76,19 +58,19 @@ var time: Date
 The time's corresponding time zone.
 
 ``` swift
-var timeZone: TimeZone?
+var timeZone:​ TimeZone?
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Signature, rhs: Signature) -> Bool
+public static func ==(lhs:​ Signature, rhs:​ Signature) -> Bool
 ```
 
-### `hash(into:)`
+### `hash(into:​)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher:​ inout Hasher)
 ```

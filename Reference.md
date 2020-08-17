@@ -6,44 +6,24 @@ A branch, note, or tag.
 public class Reference
 ```
 
-> Seealso: \`Branch\`
+> 
 
-> Seealso: \`Note\`
+> 
 
-> Seealso: \`Tag\`
+> 
 
 ## Inheritance
 
 `Equatable`
 
-## Initializers
-
-### `init(_:)`
-
-``` swift
-required init(_ pointer: OpaquePointer)
-```
-
 ## Properties
-
-### `pointer`
-
-``` swift
-var pointer: OpaquePointer!
-```
-
-### `managed`
-
-``` swift
-var managed: Bool
-```
 
 ### `name`
 
 The reference name.
 
 ``` swift
-var name: String
+var name:​ String
 ```
 
 ### `owner`
@@ -51,27 +31,19 @@ var name: String
 The repository containing the reference.
 
 ``` swift
-var owner: Repository
-```
-
-### `target`
-
-The target of the reference.
-
-``` swift
-var target: Object.ID?
+var owner:​ Repository
 ```
 
 ## Methods
 
-### `normalize(name:format:)`
+### `normalize(name:​format:​)`
 
 ``` swift
-public static func normalize(name: String, format: Format) throws -> String
+public static func normalize(name:​ String, format:​ Format) throws -> String
 ```
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Reference, rhs: Reference) -> Bool
+public static func ==(lhs:​ Reference, rhs:​ Reference) -> Bool
 ```

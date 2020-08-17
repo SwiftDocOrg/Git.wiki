@@ -3,7 +3,7 @@
 A file revision object.
 
 ``` swift
-public final class Blob: Object
+public final class Blob:​ Object
 ```
 
 ## Inheritance
@@ -12,16 +12,10 @@ public final class Blob: Object
 
 ## Properties
 
-### `type`
-
-``` swift
-var type: git_object_t
-```
-
 ### `data`
 
 The blob contents.
 
 ``` swift
-var data: Data
+var data:​ Data
 ```

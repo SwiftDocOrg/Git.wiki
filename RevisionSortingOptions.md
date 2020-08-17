@@ -1,13 +1,13 @@
 # RevisionSortingOptions
 
 Options for the order of the sequence returned by
-`Repository.revisions(with:)`.
+`Repository.revisions(with:​)`.
 
 ``` swift
-public struct RevisionSortingOptions: OptionSet
+public struct RevisionSortingOptions:​ OptionSet
 ```
 
-> Seealso: \`Repository.revisions(with:)\`
+> 
 
 ## Inheritance
 
@@ -15,10 +15,10 @@ public struct RevisionSortingOptions: OptionSet
 
 ## Initializers
 
-### `init(rawValue:)`
+### `init(rawValue:​)`
 
 ``` swift
-public init(rawValue: UInt32)
+public init(rawValue:​ UInt32)
 ```
 
 ## Properties
@@ -26,7 +26,7 @@ public init(rawValue: UInt32)
 ### `rawValue`
 
 ``` swift
-var rawValue: UInt32
+var rawValue:​ UInt32
 ```
 
 ### `time`

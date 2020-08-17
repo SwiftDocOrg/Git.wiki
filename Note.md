@@ -3,7 +3,7 @@
 A note attached to a commit.
 
 ``` swift
-public final class Note: Reference
+public final class Note:​ Reference
 ```
 
 ## Inheritance
@@ -15,17 +15,17 @@ public final class Note: Reference
 ### `author`
 
 ``` swift
-var author: Signature
+var author:​ Signature
 ```
 
 ### `committer`
 
 ``` swift
-var committer: Signature
+var committer:​ Signature
 ```
 
 ### `message`
 
 ``` swift
-var message: String!
+var message:​ String!
 ```

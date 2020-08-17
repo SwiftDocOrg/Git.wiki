@@ -51,11 +51,3 @@ and 'master' becomes a valid name.
 ``` swift
 case refspecShorthand
 ```
-
-## Properties
-
-### `rawValue`
-
-``` swift
-var rawValue: git_reference_format_t
-```

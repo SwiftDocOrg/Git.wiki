@@ -3,7 +3,7 @@
 A commit object.
 
 ``` swift
-public final class Commit: Object
+public final class Commit:​ Object
 ```
 
 ## Inheritance
@@ -12,18 +12,12 @@ public final class Commit: Object
 
 ## Properties
 
-### `type`
-
-``` swift
-var type: git_object_t
-```
-
 ### `tree`
 
 The tree containing the commit, if any.
 
 ``` swift
-var tree: Tree?
+var tree:​ Tree?
 ```
 
 ### `parents`
@@ -31,7 +25,7 @@ var tree: Tree?
 The parents of the commit.
 
 ``` swift
-var parents: [Commit]
+var parents:​ [Commit]
 ```
 
 ### `message`
@@ -39,7 +33,7 @@ var parents: [Commit]
 The commit message, if any.
 
 ``` swift
-var message: String?
+var message:​ String?
 ```
 
 ### `author`
@@ -47,7 +41,7 @@ var message: String?
 The signature of the author.
 
 ``` swift
-var author: Signature
+var author:​ Signature
 ```
 
 ### `committer`
@@ -55,35 +49,35 @@ var author: Signature
 The signature of the committer.
 
 ``` swift
-var committer: Signature
+var committer:​ Signature
 ```
 
 ## Methods
 
-### `distance(to:)`
+### `distance(to:​)`
 
 Calculates the number of unique revisions to another commit.
 
 ``` swift
-public func distance(to upstream: Commit) throws -> (ahead: Int, behind: Int)
+public func distance(to upstream:​ Commit) throws -> (ahead:​ Int, behind:​ Int)
 ```
 
 #### Parameters
 
-  - upstream: - upstream: The upstream commit.
+  - upstream:​ - upstream:​ The upstream commit.
 
 #### Returns
 
 A tuple with the number of commits `ahead` and `behind`.
 
-### `isDescendent(of:)`
+### `isDescendent(of:​)`
 
 Determines whether the commit is a descendent of another commit.
 
 ``` swift
-public func isDescendent(of ancestor: Commit) throws -> Bool
+public func isDescendent(of ancestor:​ Commit) throws -> Bool
 ```
 
 #### Parameters
 
-  - ancestor: - ancestor: The presumptive ancestor.
+  - ancestor:​ - ancestor:​ The presumptive ancestor.

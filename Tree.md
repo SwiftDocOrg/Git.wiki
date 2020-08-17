@@ -3,7 +3,7 @@
 A tree (directory listing) object.
 
 ``` swift
-public final class Tree: Object
+public final class Tree:​ Object
 ```
 
 ## Inheritance
@@ -12,14 +12,8 @@ public final class Tree: Object
 
 ## Properties
 
-### `type`
-
-``` swift
-var type: git_object_t
-```
-
 ### `entries`
 
 ``` swift
-var entries: [String: Entry]
+var entries:​ [String:​ Entry]
 ```

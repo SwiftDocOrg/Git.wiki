@@ -15,37 +15,11 @@ public enum Head
 ### `attached`
 
 ``` swift
-case attached(: Branch)
+case attached(:​ Branch)
 ```
 
 ### `detached`
 
 ``` swift
-case detached(: Commit)
-```
-
-## Properties
-
-### `attached`
-
-``` swift
-var attached: Bool
-```
-
-### `detached`
-
-``` swift
-var detached: Bool
-```
-
-### `branch`
-
-``` swift
-var branch: Branch?
-```
-
-### `commit`
-
-``` swift
-var commit: Commit?
+case detached(:​ Commit)
 ```

@@ -3,7 +3,7 @@
 A tag annotation.
 
 ``` swift
-public final class Annotation: Object
+public final class Annotation:​ Object
 ```
 
 ## Inheritance
@@ -12,18 +12,12 @@ public final class Annotation: Object
 
 ## Properties
 
-### `type`
-
-``` swift
-var type: git_object_t
-```
-
 ### `name`
 
 The tag name.
 
 ``` swift
-var name: String?
+var name:​ String?
 ```
 
 ### `tagger`
@@ -31,7 +25,7 @@ var name: String?
 The signature of the tag author.
 
 ``` swift
-var tagger: Signature
+var tagger:​ Signature
 ```
 
 ### `message`
@@ -39,5 +33,5 @@ var tagger: Signature
 The tag message, if any.
 
 ``` swift
-var message: String?
+var message:​ String?
 ```

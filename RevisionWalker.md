@@ -1,13 +1,13 @@
 # RevisionWalker
 
 An interface for configuring which revisions are returned by
-`Repository.revisions(with:)`.
+`Repository.revisions(with:​)`.
 
 ``` swift
 public protocol RevisionWalker
 ```
 
-> Seealso: \`Repository.revisions(with:)\`
+> 
 
 ## Requirements
 
@@ -19,28 +19,28 @@ Push the repository's `HEAD`.
 func pushHead() throws
 ```
 
-## pushGlob(\_:)
+## pushGlob(\_:​)
 
 Push matching references.
 
 ``` swift
-func pushGlob(_ glob: String) throws
+func pushGlob(_ glob:​ String) throws
 ```
 
-## pushRange(\_:)
+## pushRange(\_:​)
 
 Push a range of references.
 
 ``` swift
-func pushRange(_ range: String) throws
+func pushRange(_ range:​ String) throws
 ```
 
-## pushReference(named:)
+## pushReference(named:​)
 
 Push a reference by name.
 
 ``` swift
-func pushReference(named name: String) throws
+func pushReference(named name:​ String) throws
 ```
 
 ## hideHead()
@@ -51,36 +51,36 @@ Hide the repository's `HEAD`.
 func hideHead() throws
 ```
 
-## hideGlob(\_:)
+## hideGlob(\_:​)
 
 Hide matching references.
 
 ``` swift
-func hideGlob(_ glob: String) throws
+func hideGlob(_ glob:​ String) throws
 ```
 
-## hideCommit(with:)
+## hideCommit(with:​)
 
 Hide a commit by ID.
 
 ``` swift
-func hideCommit(with id: Commit.ID) throws
+func hideCommit(with id:​ Commit.ID) throws
 ```
 
-## hideReference(named:)
+## hideReference(named:​)
 
 Hide a reference by name.
 
 ``` swift
-func hideReference(named name: String) throws
+func hideReference(named name:​ String) throws
 ```
 
-## sort(with:)
+## sort(with:​)
 
 Sort revisions with the provided options.
 
 ``` swift
-func sort(with options: RevisionSortingOptions) throws
+func sort(with options:​ RevisionSortingOptions) throws
 ```
 
 ## simplifyFirstParent()

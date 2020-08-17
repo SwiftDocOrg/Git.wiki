@@ -3,7 +3,7 @@
 A named reference to a commit.
 
 ``` swift
-public final class Branch: Reference
+public final class Branch:​ Reference
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public final class Branch: Reference
 A pointer to the referenced commit.
 
 ``` swift
-var commit: Commit?
+var commit:​ Commit?
 ```
 
 ### `shortName`
@@ -25,7 +25,7 @@ var commit: Commit?
 The short name of the branch.
 
 ``` swift
-var shortName: String
+var shortName:​ String
 ```
 
 ### `isHEAD`
@@ -33,7 +33,7 @@ var shortName: String
 Whether `HEAD` points to the branch.
 
 ``` swift
-var isHEAD: Bool
+var isHEAD:​ Bool
 ```
 
 ### `isCheckedOut`
@@ -41,7 +41,7 @@ var isHEAD: Bool
 Whether the branch is checked out.
 
 ``` swift
-var isCheckedOut: Bool
+var isCheckedOut:​ Bool
 ```
 
 ### `isRemote`
@@ -49,7 +49,7 @@ var isCheckedOut: Bool
 Whether the branch is a remote tracking branch.
 
 ``` swift
-var isRemote: Bool
+var isRemote:​ Bool
 ```
 
 ### `isLocal`
@@ -57,5 +57,5 @@ var isRemote: Bool
 Whether the branch is local.
 
 ``` swift
-var isLocal: Bool
+var isLocal:​ Bool
 ```

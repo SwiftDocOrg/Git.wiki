@@ -3,41 +3,21 @@
 An entry in the index.
 
 ``` swift
-public final class Entry: Equatable, Comparable, Hashable
+public final class Entry:​ Equatable, Comparable, Hashable
 ```
 
 ## Inheritance
 
 `Comparable`, `Equatable`, `Hashable`
 
-## Initializers
-
-### `init(rawValue:)`
-
-``` swift
-init(rawValue: git_index_entry)
-```
-
 ## Properties
-
-### `index`
-
-``` swift
-var index: Index?
-```
-
-### `rawValue`
-
-``` swift
-var rawValue: git_index_entry
-```
 
 ### `path`
 
 The file path of the index entry.
 
 ``` swift
-var path: String
+var path:​ String
 ```
 
 ### `fileSize`
@@ -45,7 +25,7 @@ var path: String
 The size of the index entry.
 
 ``` swift
-var fileSize: Int
+var fileSize:​ Int
 ```
 
 ### `creationTime`
@@ -53,7 +33,7 @@ var fileSize: Int
 The creation time of the index entry.
 
 ``` swift
-var creationTime: Date
+var creationTime:​ Date
 ```
 
 ### `modificationTime`
@@ -61,7 +41,7 @@ var creationTime: Date
 The modification time of the index entry
 
 ``` swift
-var modificationTime: Date
+var modificationTime:​ Date
 ```
 
 ### `blob`
@@ -69,25 +49,25 @@ var modificationTime: Date
 The blob object for the index entry, if any.
 
 ``` swift
-var blob: Blob?
+var blob:​ Blob?
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Index.Entry, rhs: Index.Entry) -> Bool
+public static func ==(lhs:​ Index.Entry, rhs:​ Index.Entry) -> Bool
 ```
 
-### `<(lhs:rhs:)`
+### `<(lhs:​rhs:​)`
 
 ``` swift
-public static func <(lhs: Index.Entry, rhs: Index.Entry) -> Bool
+public static func <(lhs:​ Index.Entry, rhs:​ Index.Entry) -> Bool
 ```
 
-### `hash(into:)`
+### `hash(into:​)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher:​ inout Hasher)
 ```

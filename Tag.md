@@ -3,7 +3,7 @@
 A named reference to an object or another reference.
 
 ``` swift
-public final class Tag: Reference
+public final class Tag:​ Reference
 ```
 
 ## Inheritance
@@ -17,5 +17,5 @@ public final class Tag: Reference
 The tag's annotation, if any.
 
 ``` swift
-var annotation: Annotation?
+var annotation:​ Annotation?
 ```

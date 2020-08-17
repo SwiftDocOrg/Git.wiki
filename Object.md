@@ -6,52 +6,26 @@ A blob, commit, tree, or tag annotation.
 public class Object
 ```
 
-> Seealso: \`Blob\`
+> 
 
-> Seealso: \`Commit\`
+> 
 
-> Seealso: \`Tree\`
+> 
 
-> Seealso: \`Tag.Revision\`
+> 
 
 ## Inheritance
 
 `Equatable`, `Hashable`
 
-## Initializers
-
-### `init(_:)`
-
-``` swift
-required init(_ pointer: OpaquePointer)
-```
-
 ## Properties
-
-### `type`
-
-``` swift
-var type: git_object_t
-```
-
-### `pointer`
-
-``` swift
-var pointer: OpaquePointer!
-```
-
-### `managed`
-
-``` swift
-var managed: Bool
-```
 
 ### `id`
 
 The object's ID.
 
 ``` swift
-var id: ID
+var id:​ ID
 ```
 
 ### `owner`
@@ -59,7 +33,7 @@ var id: ID
 The repository containing the object.
 
 ``` swift
-var owner: Repository
+var owner:​ Repository
 ```
 
 ### `note`
@@ -67,25 +41,19 @@ var owner: Repository
 The note attached to the object, if any.
 
 ``` swift
-var note: Note?
+var note:​ Note?
 ```
 
 ## Methods
 
-### `type(of:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-class func type(of pointer: OpaquePointer) -> Object.Type?
+public static func ==(lhs:​ Object, rhs:​ Object) -> Bool
 ```
 
-### `==(lhs:rhs:)`
+### `hash(into:​)`
 
 ``` swift
-public static func ==(lhs: Object, rhs: Object) -> Bool
-```
-
-### `hash(into:)`
-
-``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher:​ inout Hasher)
 ```

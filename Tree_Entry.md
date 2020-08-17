@@ -3,33 +3,17 @@
 A tree entry.
 
 ``` swift
-public struct Entry: Hashable
-```
-
-## Inheritance
-
-`Hashable`
-
-## Initializers
-
-### `init(_:)`
-
-``` swift
-init(_ pointer: OpaquePointer)
-```
-
-### `init(_:)`
-
-``` swift
-public init(_ object: Object)
+public final class Entry
 ```
 
 ## Properties
 
-### `pointer`
+### `object`
+
+The object corresponding to the tree entry.
 
 ``` swift
-var pointer: OpaquePointer!
+var object:​ Object?
 ```
 
 ### `attributes`
@@ -37,7 +21,7 @@ var pointer: OpaquePointer!
 The file attributes of a tree entry
 
 ``` swift
-var attributes: Int32
+var attributes:​ Int32
 ```
 
 ### `name`
@@ -45,13 +29,5 @@ var attributes: Int32
 The filename of the tree entry.
 
 ``` swift
-var name: String
-```
-
-### `object`
-
-The object corresponding to the tree entry.
-
-``` swift
-var object: Object?
+var name:​ String
 ```

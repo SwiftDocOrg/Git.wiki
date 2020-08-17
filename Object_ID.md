@@ -3,7 +3,7 @@
 An object ID.
 
 ``` swift
-public struct ID: Equatable, Hashable, CustomStringConvertible, ExpressibleByStringLiteral
+public struct ID:​ Equatable, Hashable, CustomStringConvertible, ExpressibleByStringLiteral
 ```
 
 ## Inheritance
@@ -12,66 +12,54 @@ public struct ID: Equatable, Hashable, CustomStringConvertible, ExpressibleByStr
 
 ## Initializers
 
-### `init(rawValue:)`
-
-``` swift
-init(rawValue: git_oid)
-```
-
-### `init(string:)`
+### `init(string:​)`
 
 Creates an Object ID from a string.
 
 ``` swift
-public init(string: String) throws
+public init(string:​ String) throws
 ```
 
-### `init(bytes:)`
+### `init(bytes:​)`
 
 Creates an Object ID from a byte array.
 
 ``` swift
-public init(bytes: [UInt8]) throws
+public init(bytes:​ [UInt8]) throws
 ```
 
-### `init(data:)`
+### `init(data:​)`
 
 Creates an Object ID from data.
 
 ``` swift
-public init(data: Data) throws
+public init(data:​ Data) throws
 ```
 
-### `init(stringLiteral:)`
+### `init(stringLiteral:​)`
 
 ``` swift
-public init(stringLiteral value: StringLiteralType)
+public init(stringLiteral value:​ StringLiteralType)
 ```
 
 ## Properties
 
-### `rawValue`
-
-``` swift
-let rawValue: git_oid
-```
-
 ### `description`
 
 ``` swift
-var description: String
+var description:​ String
 ```
 
 ## Methods
 
-### `==(lhs:rhs:)`
+### `==(lhs:​rhs:​)`
 
 ``` swift
-public static func ==(lhs: Object.ID, rhs: Object.ID) -> Bool
+public static func ==(lhs:​ Object.ID, rhs:​ Object.ID) -> Bool
 ```
 
-### `hash(into:)`
+### `hash(into:​)`
 
 ``` swift
-public func hash(into hasher: inout Hasher)
+public func hash(into hasher:​ inout Hasher)
 ```
