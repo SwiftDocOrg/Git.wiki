@@ -63,6 +63,12 @@ var timeZone:​ TimeZone?
 
 ## Methods
 
+### `` `default`(for:​) ``
+
+``` swift
+public static func `default`(for repository:​ Repository) throws -> Signature
+```
+
 ### `==(lhs:​rhs:​)`
 
 ``` swift

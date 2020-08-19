@@ -12,6 +12,18 @@ public struct ID:​ Equatable, Hashable, CustomStringConvertible, ExpressibleBy
 
 ## Initializers
 
+### `init()`
+
+``` swift
+public init()
+```
+
+### `init(_:​)`
+
+``` swift
+public init<T>(_ body:​ (UnsafeMutablePointer<git_oid>) throws -> T) rethrows
+```
+
 ### `init(string:​)`
 
 Creates an Object ID from a string.

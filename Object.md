@@ -3,7 +3,7 @@
 A blob, commit, tree, or tag annotation.
 
 ``` swift
-public class Object
+public class Object:​ Identifiable
 ```
 
 > 
@@ -16,7 +16,7 @@ public class Object
 
 ## Inheritance
 
-`Equatable`, `Hashable`
+`Equatable`, `Hashable`, `Identifiable`
 
 ## Properties
 

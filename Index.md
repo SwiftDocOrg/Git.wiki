@@ -8,6 +8,18 @@ public final class Index
 
 ## Properties
 
+### `version`
+
+The index on-disk version.
+
+``` swift
+var version:​ Int
+```
+
+Valid return values are 2, 3, or 4.
+If 3 is returned, an index with version 2 may be written instead,
+if the extension data in version 3 is not necessary.
+
 ### `owner`
 
 The repository for the index.
@@ -23,18 +35,6 @@ The file path to the repository index file.
 ``` swift
 var path:​ String!
 ```
-
-### `version`
-
-The index on-disk version.
-
-``` swift
-var version:​ Int
-```
-
-Valid return values are 2, 3, or 4.
-If 3 is returned, an index with version 2 may be written instead,
-if the extension data in version 3 is not necessary.
 
 ### `entries`
 

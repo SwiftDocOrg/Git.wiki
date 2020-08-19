@@ -4,14 +4,6 @@
 public final class Repository
 ```
 
-## Initializers
-
-### `init(_:​)`
-
-``` swift
-public init(_ url:​ URL) throws
-```
-
 ## Properties
 
 ### `commonDirectory`
@@ -53,10 +45,28 @@ var head:​ Head?
 
 ## Methods
 
+### `open(at:​)`
+
+``` swift
+public class func open(at url:​ URL) throws -> Repository
+```
+
 ### `create(at:​bare:​)`
 
 ``` swift
 public class func create(at url:​ URL, bare:​ Bool = false) throws -> Repository
+```
+
+### `discover(at:​acrossFileSystems:​stoppingAt:​)`
+
+``` swift
+public class func discover(at url:​ URL, acrossFileSystems:​ Bool = true, stoppingAt ceilingDirectories:​ [String] = []) throws -> Repository
+```
+
+### `clone(from:​to:​configuration:​)`
+
+``` swift
+@discardableResult public static func clone(from remoteURL:​ URL, to localURL:​ URL, configuration:​ Clone.Configuration = .default) throws -> Repository
 ```
 
 ### `branch(named:​)`
@@ -98,10 +108,7 @@ public func revision(matching specification:​ String) throws -> (Commit?, Refe
 #### Parameters
 
   - specification:​ - specification:​ A revision specification.
-
-#### Returns
-
-A tuple containing the commit and/or reference matching the specification.
+  - Returns:​ - Returns:​ A tuple containing the commit and/or reference matching the specification.
 
 ### `distance(from:​to:​)`
 
@@ -115,10 +122,25 @@ public func distance(from local:​ Commit, to upstream:​ Commit) throws -> (a
 
   - local:​ - local:​ The local commit.
   - upstream:​ - upstream:​ The upstream commit.
+  - Returns:​ - Returns:​ A tuple with the number of commits `ahead` and `behind`.
 
-#### Returns
+### `add(path:​force:​)`
 
-A tuple with the number of commits `ahead` and `behind`.
+``` swift
+public func add(path:​ String, force:​ Bool = false) throws
+```
+
+### `add(paths:​force:​disableGlobExpansion:​)`
+
+``` swift
+public func add(paths:​ [String], force:​ Bool = false, disableGlobExpansion:​ Bool = false) throws
+```
+
+### `commit(message:​author:​committer:​)`
+
+``` swift
+@discardableResult public func commit(message:​ String, author:​ Signature? = nil, committer:​ Signature? = nil) throws -> Commit
+```
 
 ### `revisions(with:​)`
 

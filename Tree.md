@@ -8,12 +8,26 @@ public final class Tree:​ Object
 
 ## Inheritance
 
-[`Object`](./Object)
+[`Object`](./Object), `RandomAccessCollection`
+
+## Nested Type Aliases
+
+### `Element`
+
+``` swift
+public typealias Element = Entry
+```
 
 ## Properties
 
-### `entries`
+### `startIndex`
 
 ``` swift
-var entries:​ [String:​ Entry]
+var startIndex:​ Int
+```
+
+### `endIndex`
+
+``` swift
+var endIndex:​ Int
 ```

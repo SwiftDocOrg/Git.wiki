@@ -1,11 +1,13 @@
 # Types
 
+  - [Credentials](./Credentials)
   - [Error](./Error):​
     A libgit error.
   - [Index](./Index):​
     A repository index.
   - [Index.Entry](./Index_Entry):​
     An entry in the index.
+  - [Message](./Message)
   - [Object](./Object):​
     A blob, commit, tree, or tag annotation.
   - [Object.ID](./Object_ID):​
@@ -30,9 +32,20 @@
     A named reference to an object or another reference.
   - [Tag.Annotation](./Tag_Annotation):​
     A tag annotation.
+  - [Remote](./Remote)
+  - [Remote.Fetch](./Remote_Fetch)
+  - [Remote.Fetch.TagFollowing](./Remote_Fetch_TagFollowing)
+  - [Remote.Fetch.Configuration](./Remote_Fetch_Configuration)
   - [Repository](./Repository)
   - [Repository.Head](./Repository_Head):​
     The repository `HEAD` reference.
+  - [Repository.Clone](./Repository_Clone)
+  - [Repository.Clone.Local](./Repository_Clone_Local)
+  - [Repository.Clone.Configuration](./Repository_Clone_Configuration)
+  - [Repository.Checkout](./Repository_Checkout)
+  - [Repository.Checkout.Strategy](./Repository_Checkout_Strategy)
+  - [Repository.Checkout.ConflictResolution](./Repository_Checkout_ConflictResolution)
+  - [Repository.Checkout.Configuration](./Repository_Checkout_Configuration)
   - [RevisionSortingOptions](./RevisionSortingOptions):​
     Options for the order of the sequence returned by
     `Repository.revisions(with:​)`.
