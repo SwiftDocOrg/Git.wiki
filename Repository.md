@@ -164,6 +164,18 @@ Creates an annotated tag.
 public func tag(name:​ String, target:​ Object, tagger:​ Signature? = nil, message:​ String, force:​ Bool = false) throws
 ```
 
+### `tagNames()`
+
+``` swift
+public func tagNames() throws -> [String]
+```
+
+### `tagNames(matching:​)`
+
+``` swift
+public func tagNames(matching pattern:​ String) throws -> [String]
+```
+
 ### `revisions(with:​)`
 
 Returns a sequence of revisions according to the specified configuration.
