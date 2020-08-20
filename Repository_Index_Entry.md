@@ -52,6 +52,18 @@ The blob object for the index entry, if any.
 var blob:​ Blob?
 ```
 
+### `isConflict`
+
+``` swift
+var isConflict:​ Bool
+```
+
+### `stage`
+
+``` swift
+var stage:​ Stage
+```
+
 ## Methods
 
 ### `==(lhs:​rhs:​)`
