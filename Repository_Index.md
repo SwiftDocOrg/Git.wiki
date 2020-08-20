@@ -48,6 +48,14 @@ The file path to the repository index file.
 var path:​ String!
 ```
 
+### `entries`
+
+Returns a sequence of entries in the index.
+
+``` swift
+var entries:​ AnySequence<Entry>
+```
+
 ### `startIndex`
 
 ``` swift
