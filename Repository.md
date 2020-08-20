@@ -43,6 +43,12 @@ The `HEAD` of the repository.
 var head:​ Head?
 ```
 
+### `attributes`
+
+``` swift
+var attributes:​ Attributes
+```
+
 ## Methods
 
 ### `open(at:​)`

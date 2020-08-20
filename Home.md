@@ -33,6 +33,8 @@
   - [Remote.Fetch.TagFollowing](./Remote_Fetch_TagFollowing)
   - [Remote.Fetch.Configuration](./Remote_Fetch_Configuration)
   - [Repository](./Repository)
+  - [Repository.Attributes](./Repository_Attributes)
+  - [Repository.Attributes.Value](./Repository_Attributes_Value)
   - [Repository.Checkout](./Repository_Checkout)
   - [Repository.Checkout.Strategy](./Repository_Checkout_Strategy)
   - [Repository.Checkout.ConflictResolution](./Repository_Checkout_ConflictResolution)

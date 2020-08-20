@@ -17,6 +17,8 @@
   - [Remote.Fetch.Configuration](./Remote.Fetch.Configuration)
   - [Remote.Fetch.TagFollowing](./Remote.Fetch.TagFollowing)
   - [Repository](./Repository)
+  - [Repository.Attributes](./Repository.Attributes)
+  - [Repository.Attributes.Value](./Repository.Attributes.Value)
   - [Repository.Checkout](./Repository.Checkout)
   - [Repository.Checkout.Configuration](./Repository.Checkout.Configuration)
   - [Repository.Checkout.ConflictResolution](./Repository.Checkout.ConflictResolution)
