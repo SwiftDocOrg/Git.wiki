@@ -14,7 +14,7 @@ public final class Branch:​ Reference
 
 ### `commit`
 
-A pointer to the referenced commit.
+The referenced commit.
 
 ``` swift
 var commit:​ Commit?

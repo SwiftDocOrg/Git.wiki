@@ -29,3 +29,11 @@ var author:​ Signature
 ``` swift
 var committer:​ Signature
 ```
+
+### `target`
+
+The target of the reference.
+
+``` swift
+var target:​ Object?
+```

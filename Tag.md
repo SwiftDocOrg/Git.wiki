@@ -12,10 +12,26 @@ public final class Tag:​ Reference
 
 ## Properties
 
-### `annotation`
+### `name`
 
-The tag's annotation, if any.
+The tag name.
 
 ``` swift
-var annotation:​ Annotation?
+var name:​ String
+```
+
+### `target`
+
+The target of the reference.
+
+``` swift
+var target:​ Object?
+```
+
+## Methods
+
+### `peel()`
+
+``` swift
+public func peel() throws -> Object?
 ```

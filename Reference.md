@@ -39,7 +39,7 @@ var owner:​ Repository
 ### `normalize(name:​format:​)`
 
 ``` swift
-public static func normalize(name:​ String, format:​ Format) throws -> String
+public static func normalize(name:​ String, format:​ Format = .normal) throws -> String
 ```
 
 ### `==(lhs:​rhs:​)`

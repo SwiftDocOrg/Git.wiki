@@ -103,26 +103,6 @@ An error if no object exists for the
 
 The corresponding object.
 
-### `lookup(_:​)`
-
-Lookup a reference by name.
-
-``` swift
-public func lookup<T:​ Reference>(_ name:​ String) throws -> T?
-```
-
-#### Parameters
-
-  - name:​ - name:​ The reference name.
-
-#### Throws
-
-An error if no object exists for the
-
-#### Returns
-
-The corresponding object.
-
 ### `revision(matching:​)`
 
 Returns the revision matching the provided specification.
@@ -166,6 +146,22 @@ public func add(paths:​ [String], update:​ Bool = false, force:​ Bool = fa
 
 ``` swift
 @discardableResult public func commit(message:​ String, author:​ Signature? = nil, committer:​ Signature? = nil) throws -> Commit
+```
+
+### `tag(name:​target:​force:​)`
+
+Creates a lightweight tag.
+
+``` swift
+public func tag(name:​ String, target:​ Object, force:​ Bool = false) throws
+```
+
+### `tag(name:​target:​tagger:​message:​force:​)`
+
+Creates an annotated tag.
+
+``` swift
+public func tag(name:​ String, target:​ Object, tagger:​ Signature? = nil, message:​ String, force:​ Bool = false) throws
 ```
 
 ### `revisions(with:​)`

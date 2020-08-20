@@ -12,14 +12,6 @@ public final class Annotation:​ Object
 
 ## Properties
 
-### `name`
-
-The tag name.
-
-``` swift
-var name:​ String?
-```
-
 ### `tagger`
 
 The signature of the tag author.
