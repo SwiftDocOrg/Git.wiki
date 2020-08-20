@@ -156,10 +156,10 @@ public func distance(from local:​ Commit, to upstream:​ Commit) throws -> (a
 public func add(path:​ String, force:​ Bool = false) throws
 ```
 
-### `add(paths:​force:​disableGlobExpansion:​)`
+### `add(paths:​update:​force:​disableGlobExpansion:​)`
 
 ``` swift
-public func add(paths:​ [String], force:​ Bool = false, disableGlobExpansion:​ Bool = false) throws
+public func add(paths:​ [String], update:​ Bool = false, force:​ Bool = false, disableGlobExpansion:​ Bool = false) throws
 ```
 
 ### `commit(message:​author:​committer:​)`
