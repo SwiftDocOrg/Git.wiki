@@ -5,6 +5,7 @@
     A libgit error.
   - [Index](./Index):​
     A repository index.
+  - [Index.Stage](./Index_Stage)
   - [Index.Entry](./Index_Entry):​
     An entry in the index.
   - [Message](./Message)

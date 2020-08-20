@@ -6,6 +6,18 @@ A repository index.
 public final class Index
 ```
 
+## Inheritance
+
+`RandomAccessCollection`
+
+## Nested Type Aliases
+
+### `Element`
+
+``` swift
+public typealias Element = Entry
+```
+
 ## Properties
 
 ### `version`
@@ -36,12 +48,16 @@ The file path to the repository index file.
 var path:​ String!
 ```
 
-### `entries`
-
-Returns a sequence of entries in the index.
+### `startIndex`
 
 ``` swift
-var entries:​ AnySequence<Entry>
+var startIndex:​ Int
+```
+
+### `endIndex`
+
+``` swift
+var endIndex:​ Int
 ```
 
 ## Methods

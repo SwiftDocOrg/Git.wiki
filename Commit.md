@@ -12,6 +12,14 @@ public final class Commit:​ Object
 
 ## Properties
 
+### `owner`
+
+The repository containing the commit.
+
+``` swift
+var owner:​ Repository
+```
+
 ### `tree`
 
 The tree containing the commit, if any.

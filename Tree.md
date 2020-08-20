@@ -20,6 +20,14 @@ public typealias Element = Entry
 
 ## Properties
 
+### `owner`
+
+The repository containing the tree.
+
+``` swift
+var owner:​ Repository
+```
+
 ### `startIndex`
 
 ``` swift

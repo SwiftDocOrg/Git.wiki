@@ -12,6 +12,12 @@ public final class Note:​ Reference
 
 ## Properties
 
+### `message`
+
+``` swift
+var message:​ String!
+```
+
 ### `author`
 
 ``` swift
@@ -22,10 +28,4 @@ var author:​ Signature
 
 ``` swift
 var committer:​ Signature
-```
-
-### `message`
-
-``` swift
-var message:​ String!
 ```

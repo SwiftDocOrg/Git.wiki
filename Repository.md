@@ -97,6 +97,26 @@ An error if no object exists for the
 
 The corresponding object.
 
+### `lookup(_:​)`
+
+Lookup a reference by name.
+
+``` swift
+public func lookup<T:​ Reference>(_ name:​ String) throws -> T?
+```
+
+#### Parameters
+
+  - name:​ - name:​ The reference name.
+
+#### Throws
+
+An error if no object exists for the
+
+#### Returns
+
+The corresponding object.
+
 ### `revision(matching:​)`
 
 Returns the revision matching the provided specification.

@@ -3,7 +3,7 @@
 A blob, commit, tree, or tag annotation.
 
 ``` swift
-public class Object:​ Identifiable
+public class Object
 ```
 
 > 
@@ -16,17 +16,9 @@ public class Object:​ Identifiable
 
 ## Inheritance
 
-`Equatable`, `Hashable`, `Identifiable`
+`Equatable`, `Hashable`
 
 ## Properties
-
-### `id`
-
-The object's ID.
-
-``` swift
-var id:​ ID
-```
 
 ### `owner`
 
@@ -34,6 +26,14 @@ The repository containing the object.
 
 ``` swift
 var owner:​ Repository
+```
+
+### `id`
+
+The object's ID.
+
+``` swift
+var id:​ ID
 ```
 
 ### `note`
@@ -45,6 +45,12 @@ var note:​ Note?
 ```
 
 ## Methods
+
+### `add(note:​author:​committer:​force:​)`
+
+``` swift
+@discardableResult public func add(note:​ String, author:​ Signature? = nil, committer:​ Signature? = nil, force:​ Bool = false) throws -> Note?
+```
 
 ### `==(lhs:​rhs:​)`
 

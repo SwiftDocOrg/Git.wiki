@@ -8,6 +8,7 @@
   - [Error](./Error)
   - [Index](./Index)
   - [Index.Entry](./Index.Entry)
+  - [Index.Stage](./Index.Stage)
   - [Message](./Message)
   - [Note](./Note)
   - [Object](./Object)
