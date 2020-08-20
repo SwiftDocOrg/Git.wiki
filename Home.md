@@ -3,11 +3,6 @@
   - [Credentials](./Credentials)
   - [Error](./Error):​
     A libgit error.
-  - [Index](./Index):​
-    A repository index.
-  - [Index.Stage](./Index_Stage)
-  - [Index.Entry](./Index_Entry):​
-    An entry in the index.
   - [Message](./Message)
   - [Object](./Object):​
     A blob, commit, tree, or tag annotation.
@@ -38,15 +33,20 @@
   - [Remote.Fetch.TagFollowing](./Remote_Fetch_TagFollowing)
   - [Remote.Fetch.Configuration](./Remote_Fetch_Configuration)
   - [Repository](./Repository)
-  - [Repository.Head](./Repository_Head):​
-    The repository `HEAD` reference.
-  - [Repository.Clone](./Repository_Clone)
-  - [Repository.Clone.Local](./Repository_Clone_Local)
-  - [Repository.Clone.Configuration](./Repository_Clone_Configuration)
   - [Repository.Checkout](./Repository_Checkout)
   - [Repository.Checkout.Strategy](./Repository_Checkout_Strategy)
   - [Repository.Checkout.ConflictResolution](./Repository_Checkout_ConflictResolution)
   - [Repository.Checkout.Configuration](./Repository_Checkout_Configuration)
+  - [Repository.Clone](./Repository_Clone)
+  - [Repository.Clone.Local](./Repository_Clone_Local)
+  - [Repository.Clone.Configuration](./Repository_Clone_Configuration)
+  - [Repository.Head](./Repository_Head):​
+    The repository `HEAD` reference.
+  - [Repository.Index](./Repository_Index):​
+    A repository index.
+  - [Repository.Index.Stage](./Repository_Index_Stage)
+  - [Repository.Index.Entry](./Repository_Index_Entry):​
+    An entry in the index.
   - [RevisionSortingOptions](./RevisionSortingOptions):​
     Options for the order of the sequence returned by
     `Repository.revisions(with:​)`.
