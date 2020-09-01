@@ -16,5 +16,5 @@ public convenience init(name:​ String? = nil, url:​ URL) throws
 
 #### Parameters
 
-  - name:​ - name:​ The name of the remote, if any.
-  - url:​ - url:​ The url of the remote.
+  - name:​ The name of the remote, if any.
+  - url:​ The url of the remote.

@@ -27,3 +27,11 @@ The tag message, if any.
 ``` swift
 var message:​ String?
 ```
+
+## Methods
+
+### `peel()`
+
+``` swift
+public func peel<T:​ Object>() throws -> T?
+```

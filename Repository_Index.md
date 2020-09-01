@@ -83,4 +83,16 @@ public func reload(force:​ Bool) throws
 
 #### Parameters
 
-  - force:​ - force:​ If true, this performs a "hard" read that discards in-memory changes and always reloads the on-disk index data. If there is no on-disk version, the index will be cleared. If false, this does a "soft" read that reloads the index data from disk only if it has changed since the last time it was loaded. Purely in-memory index data will be untouched.
+  - force:​ If true, this performs a "hard" read that discards in-memory changes and always reloads the on-disk index data. If there is no on-disk version, the index will be cleared. If false, this does a "soft" read that reloads the index data from disk only if it has changed since the last time it was loaded. Purely in-memory index data will be untouched.
+
+### `add(path:​force:​)`
+
+``` swift
+public func add(path:​ String, force:​ Bool = false) throws
+```
+
+### `add(paths:​update:​force:​disableGlobExpansion:​)`
+
+``` swift
+public func add(paths:​ [String], update:​ Bool = false, force:​ Bool = false, disableGlobExpansion:​ Bool = false) throws
+```

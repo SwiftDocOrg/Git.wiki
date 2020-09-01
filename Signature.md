@@ -22,10 +22,10 @@ public convenience init(name:​ String, email:​ String, time:​ Date = Date(
 
 #### Parameters
 
-  - name:​ - name:​ The name of the signer.
-  - email:​ - email:​ The email of the signer.
-  - time:​ - time:​ The time at which the action occurred.
-  - timeZone:​ - timeZone:​ The time's corresponding time zone.
+  - name:​ The name of the signer.
+  - email:​ The email of the signer.
+  - time:​ The time at which the action occurred.
+  - timeZone:​ The time's corresponding time zone.
 
 ## Properties
 

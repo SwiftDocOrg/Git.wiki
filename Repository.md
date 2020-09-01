@@ -83,26 +83,6 @@ Returns a branch by name.
 public func branch(named name:​ String) throws -> Branch?
 ```
 
-### `lookup(_:​)`
-
-Lookup an object by ID.
-
-``` swift
-public func lookup<T:​ Object>(_ id:​ Object.ID) throws -> T?
-```
-
-#### Parameters
-
-  - id:​ - id:​ The object ID.
-
-#### Throws
-
-An error if no object exists for the
-
-#### Returns
-
-The corresponding object.
-
 ### `revision(matching:​)`
 
 Returns the revision matching the provided specification.
@@ -113,8 +93,8 @@ public func revision(matching specification:​ String) throws -> (Commit?, Refe
 
 #### Parameters
 
-  - specification:​ - specification:​ A revision specification.
-  - Returns:​ - Returns:​ A tuple containing the commit and/or reference matching the specification.
+  - specification:​ A revision specification.
+  - Returns:​ A tuple containing the commit and/or reference matching the specification.
 
 ### `distance(from:​to:​)`
 
@@ -126,42 +106,30 @@ public func distance(from local:​ Commit, to upstream:​ Commit) throws -> (a
 
 #### Parameters
 
-  - local:​ - local:​ The local commit.
-  - upstream:​ - upstream:​ The upstream commit.
-  - Returns:​ - Returns:​ A tuple with the number of commits `ahead` and `behind`.
+  - local:​ The local commit.
+  - upstream:​ The upstream commit.
+  - Returns:​ A tuple with the number of commits `ahead` and `behind`.
 
-### `add(path:​force:​)`
-
-``` swift
-public func add(path:​ String, force:​ Bool = false) throws
-```
-
-### `add(paths:​update:​force:​disableGlobExpansion:​)`
+### `createCommit(message:​author:​committer:​)`
 
 ``` swift
-public func add(paths:​ [String], update:​ Bool = false, force:​ Bool = false, disableGlobExpansion:​ Bool = false) throws
+@discardableResult public func createCommit(message:​ String, author:​ Signature? = nil, committer:​ Signature? = nil) throws -> Commit
 ```
 
-### `commit(message:​author:​committer:​)`
-
-``` swift
-@discardableResult public func commit(message:​ String, author:​ Signature? = nil, committer:​ Signature? = nil) throws -> Commit
-```
-
-### `tag(name:​target:​force:​)`
+### `createLightweightTag(named:​target:​force:​)`
 
 Creates a lightweight tag.
 
 ``` swift
-public func tag(name:​ String, target:​ Object, force:​ Bool = false) throws
+public func createLightweightTag(named name:​ String, target:​ Object, force:​ Bool = false) throws
 ```
 
-### `tag(name:​target:​tagger:​message:​force:​)`
+### `createAnnotatedTag(named:​target:​tagger:​message:​force:​)`
 
 Creates an annotated tag.
 
 ``` swift
-public func tag(name:​ String, target:​ Object, tagger:​ Signature? = nil, message:​ String, force:​ Bool = false) throws
+public func createAnnotatedTag(named name:​ String, target:​ Object, tagger:​ Signature? = nil, message:​ String, force:​ Bool = false) throws
 ```
 
 ### `tagNames()`
@@ -186,7 +154,7 @@ public func revisions(with configuration:​ (RevisionWalker) throws -> Void) th
 
 #### Parameters
 
-  - configuration:​ - configuration:​ A closure whose argument can be modified to change which revisions are returned by the sequence, and the order in which they appear.
+  - configuration:​ A closure whose argument can be modified to change which revisions are returned by the sequence, and the order in which they appear.
 
 #### Throws
 

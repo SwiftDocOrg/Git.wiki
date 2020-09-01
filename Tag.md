@@ -27,11 +27,3 @@ The target of the reference.
 ``` swift
 var target:​ Object?
 ```
-
-## Methods
-
-### `peel()`
-
-``` swift
-public func peel() throws -> Object?
-```

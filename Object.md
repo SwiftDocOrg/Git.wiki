@@ -46,10 +46,10 @@ var note:​ Note?
 
 ## Methods
 
-### `add(note:​author:​committer:​force:​)`
+### `addNote(_:​author:​committer:​force:​)`
 
 ``` swift
-@discardableResult public func add(note:​ String, author:​ Signature? = nil, committer:​ Signature? = nil, force:​ Bool = false) throws -> Note?
+@discardableResult public func addNote(_ message:​ String, author:​ Signature? = nil, committer:​ Signature? = nil, force:​ Bool = false) throws -> Note?
 ```
 
 ### `==(lhs:​rhs:​)`

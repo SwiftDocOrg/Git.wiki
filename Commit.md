@@ -72,7 +72,7 @@ public func distance(to upstream:​ Commit) throws -> (ahead:​ Int, behind:�
 
 #### Parameters
 
-  - upstream:​ - upstream:​ The upstream commit.
+  - upstream:​ The upstream commit.
 
 #### Returns
 
@@ -88,4 +88,4 @@ public func isDescendent(of ancestor:​ Commit) throws -> Bool
 
 #### Parameters
 
-  - ancestor:​ - ancestor:​ The presumptive ancestor.
+  - ancestor:​ The presumptive ancestor.
