@@ -34,6 +34,12 @@ The repository containing the reference.
 var owner:​ Repository
 ```
 
+### `target`
+
+``` swift
+var target:​ Object?
+```
+
 ## Methods
 
 ### `normalize(name:​format:​)`
