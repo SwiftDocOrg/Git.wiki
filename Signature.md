@@ -3,12 +3,12 @@
 An action signature (e.g. for committers, taggers, etc).
 
 ``` swift
-public class Signature
+public struct Signature
 ```
 
 ## Inheritance
 
-`Equatable`, `Hashable`
+`Codable`, `Equatable`, `Hashable`
 
 ## Initializers
 
@@ -17,7 +17,7 @@ public class Signature
 Creates a signature with the specified name, email, time, and time zone.
 
 ``` swift
-public convenience init(name:​ String, email:​ String, time:​ Date = Date(), timeZone:​ TimeZone = TimeZone.current) throws
+public init(name:​ String, email:​ String, time:​ Date = Date(), timeZone:​ TimeZone = TimeZone.current) throws
 ```
 
 #### Parameters
@@ -26,6 +26,12 @@ public convenience init(name:​ String, email:​ String, time:​ Date = Date(
   - email:​ The email of the signer.
   - time:​ The time at which the action occurred.
   - timeZone:​ The time's corresponding time zone.
+
+### `init(from:​)`
+
+``` swift
+public init(from decoder:​ Decoder) throws
+```
 
 ## Properties
 
@@ -79,4 +85,10 @@ public static func ==(lhs:​ Signature, rhs:​ Signature) -> Bool
 
 ``` swift
 public func hash(into hasher:​ inout Hasher)
+```
+
+### `encode(to:​)`
+
+``` swift
+public func encode(to encoder:​ Encoder) throws
 ```
