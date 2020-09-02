@@ -8,7 +8,7 @@ public struct Signature
 
 ## Inheritance
 
-`Codable`, `Equatable`, `Hashable`
+`Codable`, `CustomStringConvertible`, `Equatable`, `Hashable`
 
 ## Initializers
 
@@ -65,6 +65,12 @@ The time's corresponding time zone.
 
 ``` swift
 var timeZone:​ TimeZone?
+```
+
+### `description`
+
+``` swift
+var description:​ String
 ```
 
 ## Methods
